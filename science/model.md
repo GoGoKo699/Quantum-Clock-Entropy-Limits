@@ -81,6 +81,10 @@ For the lower inequality, $\mathcal P\le e^{2\Sigma}\tanh(\Sigma/2) \lt e^{2\Sig
 
 Multiplying $H$ and both jump rates by a common positive timescale factor multiplies $j,D$ equally. It preserves $F,\mathcal P,r$ and $\Sigma$. With $\Gamma=1$, the construction satisfies $`\|H\|\le1/\sqrt3`$ but $j=\Theta(d^{-2})$. Restoring a general $\Gamma$ gives $`\|H\|\le\Gamma/\sqrt3`$ and $j=\Theta(\Gamma d^{-2})$. Maintaining a fixed rate by increasing $\Gamma$ would therefore increase the dynamical strength resource.
 
+### A fixed-rate question
+
+The [rate–precision frontier](rate_precision_frontier.md) fixes the forward rate $\Gamma$, the reverse ratio $r$, and a centered Hamiltonian norm budget $B$. It assumes orthogonal reset ports and uses the dimension of their active space. Its optimization compares clocks at a specified signed current $j$ and takes the long-time limit for each fixed clock. The exact optimum is identified above the three-level rate ceiling.
+
 ## 4. Affinity and entropy are separate premises
 
 The Lindblad equation above specifies event statistics, not all reservoir temperatures or heat flows. The general theorem is an affinity statement. In the tightly coupled local-detailed-balance implementation described in [the thermodynamic account](thermodynamic_interface.md), the steady reservoir entropy rate is $k_{\mathrm B}\Sigma j$. Under that additional premise, $\Sigma$ is entropy produced per net tick in units of $k_{\mathrm B}$.

@@ -1,6 +1,6 @@
 # Quantum Clock Entropy Limits
 
-> Dimension-independent precision limits and logarithmic affinity cost for a quantum clock with one complete rank-one reset interface.
+> Finite-affinity precision limits, logarithmic affinity cost and the exact high-rate frontier of a complete-reset quantum clock.
 
 ## Start here
 
@@ -10,6 +10,7 @@
 ## Scientific story
 
 - [Precision bound](science/precision_bound.md): no-count stability, integrated endpoint reciprocity, accretive-resolvent compression and the renewal-reward variance bound.
+- [High-rate frontier](science/rate_precision_frontier.md): centered Hamiltonian budget, active-dimension rate obstruction, exact resonant optimum over all finite clockworks in the highest-rate interval, and an all-rate signed hazard bound.
 - [Finite-bias construction](science/achievability.md): an explicit bounded-strength chain, the ideal Erlang escape law, killed-evolution stability and uniform finite-reverse-rate control.
 - [Extensions and boundaries](science/extensions.md): stable unital inter-tick dynamics, coincident or disconnected endpoints, dark components, retained memory and alternative estimators.
 - [Thermodynamic interface](science/thermodynamic_interface.md): local detailed balance, the serial two-temperature reset path, the bounded-boundary entropy identity and microscopic approximation limits.
@@ -26,6 +27,7 @@
 - [Sources](references/README.md): bibliographic identities and source scope.
 - [Structured sources](references/sources.json): machine-readable bibliographic records.
 - [Verification guide](verification/README.md): commands, numerical conventions, covered cases and limits.
+- [Frontier verifier](verification/check_frontier.py) and [results](verification/frontier_results.json): full-generator stationary and fluctuation checks, matched-rate detuning, and weak coupling to an active level.
 - [Calculation code](verification/run_checks.py) and [recorded results](verification/results.json): tilted-generator and independent block-moment checks, absorption constraints and exact rational characteristic identities.
 
 ## Essential distinctions

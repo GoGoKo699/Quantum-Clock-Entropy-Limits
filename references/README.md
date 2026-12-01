@@ -81,3 +81,15 @@ The contraction/source-balance identities and bright–dark decomposition are sh
 **Quantum Transport Precision**, source account at commit `eec1dd6147facc422b5ea372ba385dd96f213963`: [model](https://github.com/GoGoKo699/Quantum-Transport-Precision/blob/eec1dd6147facc422b5ea372ba385dd96f213963/science/model.md) · [size bound](https://github.com/GoGoKo699/Quantum-Transport-Precision/blob/eec1dd6147facc422b5ea372ba385dd96f213963/science/size_bound.md).
 
 The inspected account concerns serial noninteracting fermionic transport and its size/contact resources. Its jump and retained-state structure differ from the full-reset model here.
+
+## MES23
+
+Florian Meier, Emanuel Schwarzhans, Paul Erker and Marcus Huber, **Fundamental accuracy-resolution trade-off for timekeeping devices**, *Physical Review Letters* **131**, 220201 (2023). [DOI](https://doi.org/10.1103/PhysRevLett.131.220201) · [Primary PDF](https://arxiv.org/pdf/2301.05173).
+
+The bounded-hazard theorem controls unsigned waiting-time accuracy. Its hazard argument is inherited here. Inserting a fixed pause after each negative tick extends it to the signed current.
+
+## MLBF21
+
+Paul Menczel, Eetu Loisa, Kay Brandner and Christian Flindt, **Thermodynamic uncertainty relations for coherently driven open quantum systems**, *Journal of Physics A* **54**, 314002 (2021). [DOI](https://doi.org/10.1088/1751-8121/ac0c8f) · [Primary PDF](https://arxiv.org/pdf/2104.12712).
+
+Section 2.1, Eqs. (6)–(10), gives the same detuned qubit cumulants in rotating-frame variables and minimizes the thermodynamic uncertainty product over the qubit parameters. The all-dimension high-rate exclusion and budget-constrained frontier are separate results.

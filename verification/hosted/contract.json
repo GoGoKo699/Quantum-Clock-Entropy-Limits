@@ -24,6 +24,45 @@
       "index": 11,
       "source_sha256": "5f02342d6509f7cd16c4a204cc7546ded464237cc0e94b0fb5dbeaf7668e9b5b",
       "expected_text": "j=\u0398(d\u22122)"
+    },
+    {
+      "path": "README.md",
+      "index": 14,
+      "source_sha256": "abb37dad919938038ae87a7ab5d901f98fd78eeae681c3afe33a5e7ef4cc5d88",
+      "required_text": [
+        "J2=",
+        "\u0393(1\u2212r)",
+        "4B2"
+      ]
+    },
+    {
+      "path": "README.md",
+      "index": 17,
+      "source_sha256": "c702a446a1be3c48975192d21f56425df1600fe9d6e93da49beef497167a0c04",
+      "required_text": [
+        "Fmin(j)=",
+        "u(1\u2212u)",
+        "Pmax(j)="
+      ]
+    },
+    {
+      "path": "science/rate_precision_frontier.md",
+      "index": 15,
+      "source_sha256": "adc746644589ba10433977b79aed559841c6c339fb888f2c38ac8c18b5939266",
+      "required_text": [
+        "\u03ba=",
+        "Jd=",
+        "(d\u22122)r"
+      ]
+    },
+    {
+      "path": "science/rate_precision_frontier.md",
+      "index": 49,
+      "source_sha256": "581881da63e252bf70558b4be571f5206ed17ae076d629fcc6ff8d4800767f9f",
+      "required_text": [
+        "rpaI",
+        "\u2265rpaI"
+      ]
     }
   ]
 }

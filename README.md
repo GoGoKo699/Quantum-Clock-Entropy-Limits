@@ -1,6 +1,6 @@
 # Quantum Clock Entropy Limits
 
-How much reset bias is needed to sustain a precise quantum clock? Coherent dynamics can greatly improve tick regularity, but a finite reverse rate remains a source of fluctuations. This repository establishes a dimension-independent precision ceiling for a clock with one complete reset interface and gives a finite-bias construction with logarithmic affinity cost.
+How much reset bias is needed to sustain a precise quantum clock? Coherent dynamics can greatly improve tick regularity, but a finite reverse rate remains a source of fluctuations. This project bounds precision at finite reset affinity, constructs a clock with logarithmic affinity cost, and identifies the exact precision frontier at high net tick rates.
 
 ## Main result
 
@@ -39,6 +39,24 @@ The bound is uniform over the Hilbert-space dimension, Hamiltonian spectrum, coh
 
 Thus the optimal cost has logarithmic order in this architecture. The coefficients are not sharp. At fixed forward jump rate, the construction has net tick rate $j=\Theta(d^{-2})$: its increasing precision comes with slower operation.
 
+## The high-rate frontier
+
+For orthogonal ports and fixed forward jump rate $\Gamma$, impose a centered Hamiltonian norm budget $B$. The [rate theorem](science/rate_precision_frontier.md) gives the maximum net rate over all finite active clockworks,
+
+```math
+J_2=\frac{\Gamma(1-r)}{2+\Gamma^2(1+r)^2/(4B^2)}.
+```
+
+A stricter ceiling $J_3$ holds whenever three or more levels participate in the dynamics. Throughout $J_3\lt j\le J_2$, a resonant qubit attains the exact best signed-count precision:
+
+```math
+F_{\min}(j)=\frac{1+r}{1-r}-\frac{3(1-r)}{1+r}\,u(1-u),
+\qquad u=\frac{2j}{\Gamma(1-r)},
+\qquad \mathcal P_{\max}(j)=\frac{1}{F_{\min}(j)}.
+```
+
+Finite reverse bias forces every active level to carry stationary weight. This yields the dimension exclusion and explains why adding coherent levels cannot improve fast ticking in this range.
+
 ## Meaning and scope
 
 $\Sigma$ is exactly the logarithm of the jump-rate ratio. Its interpretation as reservoir entropy per **net** tick, in units of $k_{\mathrm B}$, requires a locally detailed-balanced, tightly coupled implementation. The [thermodynamic interface](science/thermodynamic_interface.md) explains that identification and its physical limits.
@@ -54,6 +72,7 @@ The exponential quantum precision advantage was demonstrated by [Meier et al.](r
 | What is the clock, and what is charged? | [Model and observables](science/model.md) |
 | Why does finite affinity impose a ceiling? | [Precision bound](science/precision_bound.md) |
 | Can logarithmic affinity cost be attained? | [Finite-bias construction](science/achievability.md) |
+| How fast can the clock tick at fixed coupling strength? | [Rate bound and exact high-rate precision](science/rate_precision_frontier.md) |
 | Which noise and boundary cases are covered? | [Extensions and boundaries](science/extensions.md) |
 | When is affinity physical entropy? | [Thermodynamic interface](science/thermodynamic_interface.md) |
 | What is inherited, and what is added? | [Related work](references/related_work.md) and [sources](references/README.md) |
@@ -75,9 +94,10 @@ From the repository root, with Python 3.10 or later:
 ```bash
 python -m pip install -r verification/requirements.txt
 python verification/run_checks.py --output verification/results.json
+python verification/check_frontier.py --output verification/frontier_results.json
 ```
 
-The suite compares tilted-generator cumulants with independent renewal-block moments, tests the absorption constraint for real and complex Hamiltonians and unital noise, and checks the exceptional-point recurrence in exact rational arithmetic. Finite checks support the implementations; the general statements are proved in the scientific pages.
+The suite compares tilted-generator cumulants with independent renewal-block moments, tests the absorption constraint for real and complex Hamiltonians and unital noise, and checks the exceptional-point recurrence in exact rational arithmetic. The frontier checks also compare fixed-rate resonant and detuned clocks and test the stationary population constraint in larger clockworks. The scientific pages prove the general statements.
 
 ## Purpose and contact
 
