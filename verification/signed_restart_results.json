@@ -1,0 +1,325 @@
+{
+  "exact_witness": {
+    "j": "1690471/30143105",
+    "qubit_g_squared": "95763581/132383950",
+    "qubit_D": "785810511625177493773526/1390226531670973310202045",
+    "qutrit_D": "6467147094864647476469/12050820999511982988355",
+    "qubit_F": "785810511625177493773526/77966010310495946674059",
+    "qutrit_F": "6467147094864647476469/675828300563794652021",
+    "clean_J3": "20/397",
+    "qutrit_rate_when_qubits_have_no_positive_rate": "52883/31215130",
+    "nonpositive_qubit_ceiling_at_r_19_over_20_gamma_1_over_10": "-17/49630"
+  },
+  "slices": {
+    "sine (r=4/5, gamma=1/25, sine=0)": {
+      "current": {
+        "zero_brackets": [],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "budget_margin": {
+        "zero_brackets": [],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "gain": {
+        "zero_brackets": [],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "gain_derivative": {
+        "zero_brackets": [],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      }
+    },
+    "sine (r=4/5, gamma=409/20000, sine=0)": {
+      "current": {
+        "zero_brackets": [],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "budget_margin": {
+        "zero_brackets": [],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "gain": {
+        "zero_brackets": [
+          [
+            -0.0486541142721082,
+            -0.048654114272088454,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      }
+    },
+    "sine (r=39/40, gamma=1/25, sine=0)": {
+      "current": {
+        "zero_brackets": [
+          [
+            -0.5792156060067352,
+            -0.5792156060066527,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": -1
+      },
+      "budget_margin": {
+        "zero_brackets": [
+          [
+            0.10305875283177274,
+            0.10305875283182575,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "gain": {
+        "zero_brackets": [],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      }
+    },
+    "gamma (r=9/10, gamma=0, sine=1)": {
+      "current": {
+        "zero_brackets": [
+          [
+            0.19396276808865287,
+            0.19396276808869245,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "budget_margin": {
+        "zero_brackets": [
+          [
+            0.09441869303594524,
+            0.0944186930359946,
+            1
+          ],
+          [
+            0.18851539689896638,
+            0.18851539689900898,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "gain": {
+        "zero_brackets": [
+          [
+            0.00376909273196823,
+            0.003769092732063054,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": -1
+      }
+    },
+    "gamma (r=4/5, gamma=0, sine=-1)": {
+      "current": {
+        "zero_brackets": [
+          [
+            0.3299923372040935,
+            0.32999233720413473,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "budget_margin": {
+        "zero_brackets": [],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "gain": {
+        "zero_brackets": [
+          [
+            0.020147735503190056,
+            0.02014773550327087,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": -1
+      }
+    },
+    "r (r=0, gamma=1/25, sine=-1)": {
+      "current": {
+        "zero_brackets": [
+          [
+            0.9714331614368837,
+            0.9714331614369184,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "budget_margin": {
+        "zero_brackets": [],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "gain": {
+        "zero_brackets": [
+          [
+            0.7349171724876342,
+            0.7349171724877235,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": -1
+      }
+    },
+    "gamma (r=4/5, gamma=0, sine=0)": {
+      "current": {
+        "zero_brackets": [
+          [
+            0.3484884996093378,
+            0.34848849960939976,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "budget_margin": {
+        "zero_brackets": [],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "gain": {
+        "zero_brackets": [
+          [
+            0.02046366603896567,
+            0.020463666039040797,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": -1
+      }
+    },
+    "r (r=0, gamma=1/25, sine=0)": {
+      "current": {
+        "zero_brackets": [
+          [
+            0.9800123744220127,
+            0.9800123744220524,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "budget_margin": {
+        "zero_brackets": [
+          [
+            0.9789620109311098,
+            0.9789620109311272,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "gain": {
+        "zero_brackets": [
+          [
+            0.731909359093204,
+            0.7319093590932185,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": -1
+      }
+    },
+    "gamma (r=4/5, gamma=0, sine=1)": {
+      "current": {
+        "zero_brackets": [
+          [
+            0.36715279156226416,
+            0.36715279156234415,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "budget_margin": {
+        "zero_brackets": [],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "gain": {
+        "zero_brackets": [
+          [
+            0.020759520063012668,
+            0.020759520063021144,
+            1
+          ],
+          [
+            5.531480442587393,
+            5.53148044258746,
+            1
+          ],
+          [
+            9.82830954874352,
+            9.828309548743526,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": -1
+      }
+    },
+    "r (r=0, gamma=1/25, sine=1)": {
+      "current": {
+        "zero_brackets": [
+          [
+            0.9888014684675437,
+            0.9888014684676054,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "budget_margin": {
+        "zero_brackets": [
+          [
+            0.9392044438301079,
+            0.9392044438301427,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": 1
+      },
+      "gain": {
+        "zero_brackets": [
+          [
+            0.7298057727409138,
+            0.7298057727409342,
+            1
+          ]
+        ],
+        "pole_brackets": [],
+        "sign_at_left_endpoint": -1
+      }
+    }
+  }
+}

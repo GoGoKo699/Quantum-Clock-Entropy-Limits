@@ -25,6 +25,8 @@ Its reciprocal is the largest signed-count precision at that rate. A resonant tw
 
 For positive finite $r$, the interval is nonempty since $J_3\lt J_2$. Below that interval the dimension bound still holds. Determining the optimal precision there is open. The orthogonal-port restriction matters: coincident ports can give a difference of two Poisson counters without any Hamiltonian. The result applies to the effective reset model. The [thermal interface](thermodynamic_interface.md) gives the additional conditions for interpreting $-\log r$ as reservoir entropy per net tick.
 
+A [separate extension](signed_restart_frontier.md) treats added nonunital Poisson restarts. An active qutrit can then exceed the clean three-level rate ceiling and beat the restarted qubit at the same signed rate.
+
 ## 2. Purity balance bounds the coherent current
 
 Let $\rho$ denote the stationary occupation state of the active clock, with port populations $p_a=\rho_{aa}$ and $p_b=\rho_{bb}$. One may take the normalized mean occupation of a regenerative positive-tick block. For each observable, the expected change across the block is zero because both endpoints have the same reset state. Integrating its exact generator equation up to the terminal positive tick therefore gives stationarity of the mean occupation. The expected net reward divided by the mean duration gives $j=\Gamma(p_b-rp_a)$.

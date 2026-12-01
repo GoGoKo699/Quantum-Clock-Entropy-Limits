@@ -57,6 +57,10 @@ F_{\min}(j)=\frac{1+r}{1-r}-\frac{3(1-r)}{1+r}\,u(1-u),
 
 Finite reverse bias forces every active level to carry stationary weight. This yields the dimension exclusion and explains why adding coherent levels cannot improve fast ticking in this range.
 
+## Signed ticks with hidden restarts
+
+An independent unobserved restart to the forward landing state can change which dimensions compete at high signed rates. At the same rate and fixed budgets, an explicit qutrit improves precision by **5.326%** over the exact optimal qubit. The [proof and phase map](science/signed_restart_frontier.md) give the parameter region for this family. [Quantum-Clock-Restart-Limits](https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits) supplies the whole-clock fault model and derives the [signed renewal accounting](https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/main/science/signed_restart_accounting.md), including interrupted attempts.
+
 ## Meaning and scope
 
 $\Sigma$ is exactly the logarithm of the jump-rate ratio. Its interpretation as reservoir entropy per **net** tick, in units of $k_{\mathrm B}$, requires a locally detailed-balanced, tightly coupled implementation. The [thermodynamic interface](science/thermodynamic_interface.md) explains that identification and its physical limits.
