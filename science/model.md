@@ -79,7 +79,7 @@ The [converse](precision_bound.md) and [construction](achievability.md) prove, f
 
 For the lower inequality, $\mathcal P\le e^{2\Sigma}\tanh(\Sigma/2) \lt e^{2\Sigma}$. For the upper inequality, choose the integer dimension $d=\lceil P\rceil$ in the explicit finite-bias family. These two statements optimize over the same clock class and use the same signed-current convention. They establish logarithmic order; the numerical coefficients and additive constant are not optimality claims.
 
-Multiplying $H$ and both jump rates by a common positive timescale factor multiplies $j,D$ equally. It preserves $F,\mathcal P,r$ and $\Sigma$. With $\Gamma=1$, the construction satisfies $`\|H\|\le1/\sqrt3`$ but $j=\Theta(d^{-2})$. Restoring a general $\Gamma$ gives $`\|H\|\le\Gamma/\sqrt3`$ and $j=\Theta(\Gamma d^{-2})$. Maintaining a fixed rate by increasing $\Gamma$ would therefore increase the dynamical strength resource.
+Multiplying $H$ and both jump rates by a common positive timescale factor multiplies $j,D$ equally. It preserves $F,\mathcal P,r$ and $\Sigma$. With $\Gamma=1$, the construction satisfies $`\lVert H\rVert\le1/\sqrt3`$ but $j=\Theta(d^{-2})$. Restoring a general $\Gamma$ gives $`\lVert H\rVert\le\Gamma/\sqrt3`$ and $j=\Theta(\Gamma d^{-2})$. Maintaining a fixed rate by increasing $\Gamma$ would therefore increase the dynamical strength resource.
 
 ### A fixed-rate question
 

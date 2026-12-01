@@ -148,8 +148,8 @@ The inverse exists by the stability just proved. With the Hilbert–Schmidt inne
 ```math
 \mathrm{Re}\langle X,\mathscr A X\rangle
 =\frac12\left(
-\|Q^{1/2}X\|_2^2+
-\|XQ^{1/2}\|_2^2
+\lVert Q^{1/2}X\rVert_2^2+
+\lVert XQ^{1/2}\rVert_2^2
 \right)\ge0.
 ```
 

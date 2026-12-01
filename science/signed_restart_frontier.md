@@ -6,7 +6,7 @@ A clock with three active levels can outperform the best two-level clock at the 
 
 ## Model and observation
 
-Take orthogonal ports $a,b$, counted jump maps $\mathcal J_+(X)=\Gamma P_a\operatorname{tr}(P_bX)$ and $\mathcal J_-(X)=\Gamma r P_b\operatorname{tr}(P_aX)$, and $r=e^{-\Sigma}\in(0,1)$. The centered Hamiltonian budget is $(\lambda_{\max}(H)-\lambda_{\min}(H))/2\le B$. The intrinsic total jump effect is $\Gamma(P_b+rP_a)\le\Gamma I$. The imposed fault process adds $\gamma[P_a\operatorname{tr}(X)-X]$, with its own fixed rate $\gamma\ge0$, resets the whole state, and contributes zero to the count.
+Take orthogonal ports $a,b$, counted jump maps $\mathcal J_+(X)=\Gamma P_a\mathrm{tr}(P_bX)$ and $\mathcal J_-(X)=\Gamma r P_b\mathrm{tr}(P_aX)$, and $r=e^{-\Sigma}\in(0,1)$. The centered Hamiltonian budget is $(\lambda_{\max}(H)-\lambda_{\min}(H))/2\le B$. The intrinsic total jump effect is $\Gamma(P_b+rP_a)\le\Gamma I$. The imposed fault process adds $\gamma[P_a\mathrm{tr}(X)-X]$, with its own fixed rate $\gamma\ge0$, resets the whole state, and contributes zero to the count.
 
 Write $\mathcal L$ for the complete generator at zero counting field. The observable is $N=N_+-N_-$, with stationary mean and variance rates $j,D$ and Fano factor $F=D/j$ for $j>0$. The counting-field generator is
 ```math
@@ -14,12 +14,15 @@ Write $\mathcal L$ for the complete generator at zero counting field. The observ
 ```
 All waits elapse under $\mathcal L_\chi$. In the equivalent positive-tick renewal description, each block has its full duration $T$ and net reward $Y=1-M$, where $M$ includes every reverse tick between successive positive ticks. Then $j=\mathbb EY/\mathbb ET$ and $D=\mathbb E[(Y-jT)^2]/\mathbb ET$. The [companion account](https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/main/science/signed_restart_accounting.md) gives the block transform and shows how interrupted attempts contribute to both $T$ and $M$.
 
-For $\gamma>0$, on trace-zero operators the restart acts as $-\gamma I$. The nominal Lindblad generator has spectrum in the closed left half-plane, so there is a unique stationary state and a gap of at least $\gamma$ in real part on that subspace. Here and below $\gamma=0$ uses the clean active sector. Define $A=\mathcal J_+-\mathcal J_-$, $Q=\mathcal J_++\mathcal J_-$ and $\mathcal M=\mathcal L+P_a\operatorname{tr}$. Differentiating the normalized stationary eigenbranch of $\mathcal L_\chi$ yields
+For $\gamma>0$, on trace-zero operators the restart acts as $-\gamma I$. The nominal Lindblad generator has spectrum in the closed left half-plane, so there is a unique stationary state and a gap of at least $\gamma$ in real part on that subspace. Here and below $\gamma=0$ uses the clean active sector. Define $A=\mathcal J_+-\mathcal J_-$, $Q=\mathcal J_++\mathcal J_-$ and $\mathcal M=\mathcal L+P_a\mathrm{tr}$. Differentiating the normalized stationary eigenbranch of $\mathcal L_\chi$ yields
 ```math
-\rho=\mathcal M^{-1}P_a,\qquad j=\operatorname{tr}(A\rho),\qquad
-X=\mathcal M^{-1}(j\rho-A\rho),\qquad D=\operatorname{tr}(Q\rho+2AX).
+\rho=\mathcal M^{-1}P_a,\qquad j=\mathrm{tr}(A\rho),
 ```
-The right-hand side in the response equation has trace zero, so $\operatorname{tr}X=0$. The normalization makes this an ordinary finite linear solve. The verifier evaluates it exactly at the witness and compares it with full-block renewal moments.
+
+```math
+X=\mathcal M^{-1}(j\rho-A\rho),\qquad D=\mathrm{tr}(Q\rho+2AX).
+```
+The right-hand side in the response equation has trace zero, so $\mathrm{tr}X=0$. The normalization makes this an ordinary finite linear solve. The verifier evaluates it exactly at the witness and compares it with full-block renewal moments.
 
 ## Best admissible qubit at fixed current
 
@@ -43,7 +46,7 @@ k'(0)=\frac{k_0}{h}\frac{\delta^2-h^2}{\delta^2+h^2}\ \ge -\frac{k_0}{h},
 \qquad
 g^2=\frac{h k_0}{2}\left(1+\frac{\delta^2}{h^2}\right).
 ```
-Since the coefficient of $k'(0)$ in $D$ is positive, resonance minimizes $D$ and uses the least bandwidth. Write $D_2^\star(j)$ for the result of setting $k'(0)=-k_0/h$. The matching qubit exists exactly when $0<j\le J_2^\gamma$, where
+Since the coefficient of $k'(0)$ in $D$ is positive, resonance minimizes $D$ and uses the least bandwidth. Write $D_2^\star(j)$ for the result of setting $k'(0)=-k_0/h$. The matching qubit exists exactly when $0 \lt j\le J_2^\gamma$, where
 ```math
 J_2^\gamma=\frac{W k_{\max}-\gamma V}{S+\gamma+2k_{\max}},
 \qquad k_{\max}=\frac{2B^2}{h}.
@@ -66,12 +69,12 @@ The qutrit raises signed-count precision by 5.32614%. Its current exceeds the cl
 
 ## Fixed magnitudes and arbitrary loop phase
 
-Retain the three magnitudes and put $H_{bc}=(3/20)e^{i\phi}$, where $\phi=\arg(H_{ab}H_{bc}H_{ca})$. All phases are feasible. Indeed $\operatorname{tr}H=0$, $\operatorname{tr}H^2=2(371/400)$, and the centered norm squared is $371/400-3\lambda_{\rm mid}^2/4$. Complex conjugation of the density dynamics sends $H$ to $-H^\ast$ (entrywise conjugation here). Rephasing the $b,c$ basis vectors by minus one then sends $\phi$ to $\pi-\phi$ with all observed jump maps and the reset unchanged. The comparison depends only on $s=\sin\phi$.
+Retain the three magnitudes and put $H_{bc}=(3/20)e^{i\phi}$, where $\phi=\arg(H_{ab}H_{bc}H_{ca})$. All phases are feasible. Indeed $\mathrm{tr}H=0$, $\mathrm{tr}H^2=2(371/400)$, and the centered norm squared is $371/400-3\lambda_{\rm mid}^2/4$. Complex conjugation of the density dynamics sends $H$ to $-H^\ast$ (entrywise conjugation here). Rephasing the $b,c$ basis vectors by minus one then sends $\phi$ to $\pi-\phi$ with all observed jump maps and the reset unchanged. The comparison depends only on $s=\sin\phi$.
 
 For any $r,\gamma,s$, form $\mathcal M$ in the real Hermitian coordinates
 $(aa,bb,cc,\Re ab,\Im ab,\Re ac,\Im ac,\Re bc,\Im bc)$, and evaluate the preceding rate and response formulas. The **exact gain region for this family** is
 ```math
-0<j_3(r,\gamma,s)\le J_2^\gamma(r),\qquad
+0 \lt j_3(r,\gamma,s)\le J_2^\gamma(r),\qquad
 D_2^\star(j_3;r,\gamma)-D_3(r,\gamma,s)>0.
 ```
 The test is algebraic. In particular, the characteristic determinant in $z=e^\chi$ has only the powers $z^{-1},1,z$ because each counted recycling map has rank one. Along a rational parameter slice its needed coefficients are polynomials of degree at most nine. For a phase slice the same bound follows from invariance under flipping $\cos\phi$: reduce each even power of cosine using $\cos^2\phi=1-s^2$. The verifier extracts the five determinant derivatives entering $j,D$, reconstructs them by exact polynomial interpolation on each slice, then isolates real roots and checks signs. The displayed endpoints are rounded roots.
@@ -84,13 +87,13 @@ The test is algebraic. In particular, the characteristic determinant in $z=e^\ch
 
 At each lower endpoint the two variances agree. At the upper restart endpoints and at the upper reverse-ratio endpoint for $-\pi/2$, the signed current vanishes. The other upper reverse-ratio endpoints are bandwidth saturation of the matched qubit. Affinity endpoints follow from $\Sigma=-\log r$ with the sense of the interval reversed.
 
-At $r=4/5,\gamma=1/25$ every phase gives a feasible strict improvement. The variance gap increases with $s$, from about $0.01421356$ to $0.02858304$. Closer to onset, at $r=4/5,\gamma=0.02045$, only $s<-0.04865411\ldots$ improves. At $r=39/40,\gamma=1/25$, the matched-rate gain requires $-0.57921561\ldots<s\le 0.10305875\ldots$, from positive current and comparator feasibility. At $r=19/20,\gamma=1/10,\phi=\pi/2$, the qutrit reaches $j=52883/31215130>0$ and the qubit ceiling is $-17/49630<0$. This is a separation in attainable rate. The gain region can even become disconnected along a restart slice. At $r=0.9,\phi=\pi/2$, gain occurs on approximately $(0.00376909,0.09441869]$ and $[0.18851540,0.19396277)$. Between the two intervals the qutrit has positive current above the qubit ceiling.
+At $r=4/5,\gamma=1/25$ every phase gives a feasible strict improvement. The variance gap increases with $s$, from about $0.01421356$ to $0.02858304$. Closer to onset, at $r=4/5,\gamma=0.02045$, only $s \lt -0.04865411\ldots$ improves. At $r=39/40,\gamma=1/25$, the matched-rate gain requires $-0.57921561\ldots \lt s\le 0.10305875\ldots$, from positive current and comparator feasibility. At $r=19/20,\gamma=1/10,\phi=\pi/2$, the qutrit reaches $j=52883/31215130>0$ and the qubit ceiling is $-17/49630 \lt 0$. This is a separation in attainable rate. The gain region can even become disconnected along a restart slice. At $r=0.9,\phi=\pi/2$, gain occurs on approximately $(0.00376909,0.09441869]$ and $[0.18851540,0.19396277)$. Between the two intervals the qutrit has positive current above the qubit ceiling.
 
 ![Three parameter slices showing the matched-rate gain and the qubit feasibility boundary](figures/signed_restart_gain.png)
 
 ## Weak third-level couplings
 
-The weak-coupling question fixes a positive-current qubit with $g_0<B$ first. Hold $\gamma>0$, use $H_{ac}=\varepsilon$, $H_{bc}=3\varepsilon e^{i\phi}$, and adjust $H_{ab}$ smoothly to keep its current $j_0$ fixed. The adjustment exists since the resonant qubit current is strictly increasing in $g_0>0$. Equivalently, to second order compare the qutrit at $H_{ab}=g_0$ to a resonant qubit at the qutrit's perturbed current.
+The weak-coupling question fixes a positive-current qubit with $g_0 \lt B$ first. Hold $\gamma>0$, use $H_{ac}=\varepsilon$, $H_{bc}=3\varepsilon e^{i\phi}$, and adjust $H_{ab}$ smoothly to keep its current $j_0$ fixed. The adjustment exists since the resonant qubit current is strictly increasing in $g_0>0$. Equivalently, to second order compare the qutrit at $H_{ab}=g_0$ to a resonant qubit at the qutrit's perturbed current.
 
 Write $j=j_0+\varepsilon^2 j_2+O(\varepsilon^4)$, $D=D_0+\varepsilon^2 d_2+O(\varepsilon^4)$ before the adjustment. Odd powers vanish under rephasing $c$ by minus one. The leading matched Fano difference is $10\varepsilon^2 C(\phi)$, where
 ```math
@@ -111,7 +114,7 @@ There is a strict leading-order gain for $\sin\phi>-0.815886403794$, and a stric
 | $0,\pi$ | 0.03363865 | 0.77658910 |
 | $-\pi/2$ | 0.04209937 | 0.80706545 |
 
-Here $C<0$ above each threshold while $j_0>0$, up to $\gamma=0.30083287\ldots$ or $r=0.97237803\ldots$, respectively. The matrix expansion assumes positive $\gamma$; the clean spectator limit at zero restart can have a singular stationary response.
+Here $C \lt 0$ above each threshold while $j_0>0$, up to $\gamma=0.30083287\ldots$ or $r=0.97237803\ldots$, respectively. The matrix expansion assumes positive $\gamma$; the clean spectator limit at zero restart can have a singular stationary response.
 
 ## Reproduction and scope
 

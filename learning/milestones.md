@@ -279,7 +279,7 @@ Dependencies name earlier milestones whose ideas are used directly. The source p
 
 **Central question:** What replaces unstable eigenvalue perturbation near the exceptional point?
 
-**Understanding target:** Explain the isometry from an initial state to its emitted wavepacket, the exponential-polynomial image, and the identity $S_0=W^\dagger tW$. Understand how the Laguerre compression bounds $`\|\mathcal R_0\|_{1\to1}`$ by $4d^2$ for every initial state.
+**Understanding target:** Explain the isometry from an initial state to its emitted wavepacket, the exponential-polynomial image, and the identity $S_0=W^\dagger tW$. Understand how the Laguerre compression bounds $`\lVert\mathcal R_0\rVert_{1\to1}`$ by $4d^2$ for every initial state.
 
 **Dependencies and story role:** [M06](#m06), [M08](#m08), [M09](#m09), [M20](#m20). This supplies uniform control when reverse jumps prepare a different endpoint.
 

@@ -49,7 +49,7 @@ Uncounted channels belonging to $\mathcal G$ remain active during a no-count int
 Assume that $\mathcal L_0$ is strictly stable on $\mathcal B(\mathcal K)$: every eigenvalue has negative real part. In finite dimension this implies an exponential bound
 
 ```math
-\|e^{t\mathcal L_0}\|_{1\to1}\leq C e^{-\eta t}
+\lVert e^{t\mathcal L_0}\rVert_{1\to1}\leq C e^{-\eta t}
 ```
 
 for some $C,\eta>0$. In particular, a counted tick occurs almost surely from every state in the operating sector, and its waiting time has finite moments. Define the completely positive integrated map
@@ -134,7 +134,7 @@ For a unital completely positive map $\Phi_t=e^{t\mathcal G}$, the Kadison–Sch
 \Phi_t(X)^\dagger\Phi_t(X)\leq\Phi_t(X^\dagger X).
 ```
 
-Trace preservation therefore implies $`\|\Phi_t(X)\|_2\leq\|X\|_2`$. Differentiating at $t=0$ shows
+Trace preservation therefore implies $`\lVert\Phi_t(X)\rVert_2\leq\lVert X\rVert_2`$. Differentiating at $t=0$ shows
 
 ```math
 \mathrm{Re}\langle X,-\mathcal G(X)\rangle_{\rm HS}\geq0.
