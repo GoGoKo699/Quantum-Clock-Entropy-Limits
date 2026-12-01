@@ -11,7 +11,7 @@ The resulting clock becomes slower as it becomes more precise. This rate cost is
 For every integer $d\ge2$, there is a $`d`$-dimensional clock in the [single-interface model](model.md) with orthogonal interface states, a real nearest-neighbor Hamiltonian, and forward tick rate normalized to $\Gamma=1$, such that
 
 ```math
-\|H\|\le\frac1{\sqrt3},
+\lVert H\rVert\le\frac1{\sqrt3},
 \qquad
 0 \lt r\le\frac1{65536\,d^3}
 \quad\Longrightarrow\quad
@@ -63,7 +63,7 @@ All couplings are positive. Setting $k=d-j$ rewrites them as
 g_j^2=\frac{d^2-k^2}{4d^2(4k^2-1)} \lt \frac1{12}.
 ```
 
-The row-sum bound therefore gives $`\|H\|\le2\max_jg_j \lt 1/\sqrt3`$.
+The row-sum bound therefore gives $`\lVert H\rVert\le2\max_jg_j \lt 1/\sqrt3`$.
 
 First omit backward ticks. The forward jump is $J_+=|a\rangle\langle b|$, and the no-tick amplitude matrix is
 
@@ -232,13 +232,13 @@ S_0=\mathcal R_0^\dagger(I)
 The last equality follows by integrating $`-t\,d(e^{tG_0^\dagger}e^{tG_0})/dt`$; the boundary term vanishes. Therefore
 
 ```math
-\|S_0\|\le\frac{4d}{\kappa}=4d^2.
+\lVert S_0\rVert\le\frac{4d}{\kappa}=4d^2.
 ```
 
-For a completely positive map $\Phi$, trace/operator norm duality gives $`\|\Phi\|_{1\to1}=\|\Phi^\dagger(I)\|`$. One may verify the upper bound using a Stinespring representation and obtain equality on a positive unit-trace eigenstate of $\Phi^\dagger(I)$. Applying it to $\mathcal R_0$ proves
+For a completely positive map $\Phi$, trace/operator norm duality gives $`\lVert\Phi\rVert_{1\to1}=\lVert\Phi^\dagger(I)\rVert`$. One may verify the upper bound using a Stinespring representation and obtain equality on a positive unit-trace eigenstate of $\Phi^\dagger(I)$. Applying it to $\mathcal R_0$ proves
 
 ```math
-\boxed{\|\mathcal R_0\|_{1\to1}\le B:=4d^2.}
+\boxed{\lVert\mathcal R_0\rVert_{1\to1}\le B:=4d^2.}
 ```
 
 This bound concerns all initial states, not only the endpoint used in the ideal Erlang calculation.
@@ -262,10 +262,10 @@ The operator $S_0$ is positive definite, because every nonzero initial vector ha
 ```math
 \mathcal L_0^\dagger(S_0)=-I,
 \qquad
-\|S_0\|\le B.
+\lVert S_0\rVert\le B.
 ```
 
-Since $`\|\mathcal D[V]\|_{1\to1}\le2`$, its adjoint has operator norm at most $2$. Hence
+Since $`\lVert\mathcal D[V]\rVert_{1\to1}\le2`$, its adjoint has operator norm at most $2$. Hence
 
 ```math
 \mathcal L_r^\dagger(S_0)
@@ -294,9 +294,9 @@ The identity is therefore justified before using its Neumann series.
 If $2rB\le1/2$, that series and the resolvent identity yield
 
 ```math
-\|\mathcal R_r\|_{1\to1}\le2B,
+\lVert\mathcal R_r\rVert_{1\to1}\le2B,
 \qquad
-\|\mathcal R_r-\mathcal R_0\|_{1\to1}\le4rB^2.
+\lVert\mathcal R_r-\mathcal R_0\rVert_{1\to1}\le4rB^2.
 ```
 
 Both integrated maps are completely positive. Their norm estimates will control the joint waiting-time and signed-count fluctuations.
@@ -358,7 +358,7 @@ w=r\mathrm{Tr}
 +\mathcal I_-\mathcal R_r^2)P_a\right].
 ```
 
-Since $`\|\mathcal I_-\|_{1\to1}=1`$, the resolvent estimates imply
+Since $`\lVert\mathcal I_-\rVert_{1\to1}=1`$, the resolvent estimates imply
 
 | Quantity | Bound |
 |---|---:|

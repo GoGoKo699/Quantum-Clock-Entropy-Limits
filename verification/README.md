@@ -58,6 +58,16 @@ There is no numerical differentiation of eigenvalues. The independent block calc
 
 These checks do not establish a microscopic thermal realization, the optimal coefficient of the logarithmic law, a universal bound for other clock architectures, or actual hosted mathematical rendering. Those are separate statements with separate evidence.
 
+## Signed clocks with hidden restarts
+
+```bash
+python verification/verify_signed_restart.py --certify
+python verification/check_weak_coupling.py
+python verification/plot_signed_restart.py science/figures/signed_restart_gain.png
+```
+
+The first command verifies the rational witness, compares the tilted-generator and forward-block moments, and isolates exact algebraic boundary roots for the reported slices. The second checks the weak-coupling expansion, verifies its finite-perturbation limit, and isolates the phase-dependent onsets in the two local slices. The plot samples the exact fixed-family sign test for three phases. See the [scientific account](../science/signed_restart_frontier.md) and the recorded [finite](signed_restart_results.json) and [weak-coupling](weak_coupling_results.json) checks.
+
 ## Hosted mathematical display
 
 The [hosted-rendering check](hosted/README.md) compares the exact committed Markdown expressions with their actual GitHub rendering at desktop and narrow viewport widths. Its workflow retains the source inventory, comparison report and screenshots for a separate visual review. This checks presentation of the scientific account and learning route; it does not replace the analytical or numerical checks above.

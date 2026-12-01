@@ -279,7 +279,7 @@ Dependencies name earlier milestones whose ideas are used directly. The source p
 
 **Central question:** What replaces unstable eigenvalue perturbation near the exceptional point?
 
-**Understanding target:** Explain the isometry from an initial state to its emitted wavepacket, the exponential-polynomial image, and the identity $S_0=W^\dagger tW$. Understand how the Laguerre compression bounds $`\|\mathcal R_0\|_{1\to1}`$ by $4d^2$ for every initial state.
+**Understanding target:** Explain the isometry from an initial state to its emitted wavepacket, the exponential-polynomial image, and the identity $S_0=W^\dagger tW$. Understand how the Laguerre compression bounds $`\lVert\mathcal R_0\rVert_{1\to1}`$ by $4d^2$ for every initial state.
 
 **Dependencies and story role:** [M06](#m06), [M08](#m08), [M09](#m09), [M20](#m20). This supplies uniform control when reverse jumps prepare a different endpoint.
 
@@ -396,10 +396,10 @@ Dependencies name earlier milestones whose ideas are used directly. The source p
 
 **Central question:** Can extra active levels improve signed-count precision at a fixed high net rate and fixed coherent strength?
 
-**Understanding target:** Trace the stationary purity balance and count the occupation required by each additional active level. Explain why the three-level rate ceiling restricts the high-rate regime to a qubit. Compare tilted counting statistics at the same net rate and show why resonance optimizes the precision there.
+**Understanding target:** Trace the stationary purity balance and count the occupation required by each additional active level. Explain why the three-level rate ceiling restricts the high-rate regime to a qubit. Compare tilted counting statistics at the same net rate and show why resonance optimizes the precision there. In the paired-restart extension, explain why the clean dimension cutoff ceases to apply, then distinguish same-rate precision gains from qutrit rates beyond the allowed qubit ceiling.
 
 **Dependencies and story role:** [M12](#m12), [M18](#m18), [M24](#m24), [M25](#m25), [M26](#m26), [M27](#m27), [M28](#m28), [M29](#m29). This integrates the two proof branches and their scope into the project's global meaning.
 
 **Conceptual connection:** A finite reverse rate and a fixed Hamiltonian budget turn stationarity into a dimension constraint. The fastest clocks have no room to increase precision by adding active levels.
 
-**Sources:** [WM §3.6, §4.2 and §4.7](anchor.md) · [rate–precision frontier](../science/rate_precision_frontier.md) · [fixed-rate verification](../verification/README.md#rate-and-precision-frontier).
+**Sources:** [WM §3.6, §4.2 and §4.7](anchor.md) · [rate–precision frontier](../science/rate_precision_frontier.md) · [fixed-rate verification](../verification/README.md#rate-and-precision-frontier) · [signed restart frontier](../science/signed_restart_frontier.md).
