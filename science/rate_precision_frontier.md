@@ -4,7 +4,7 @@ Fix the forward jump rate and the Hamiltonian bandwidth. Can a larger clockwork 
 
 ## 1. Model and theorem
 
-Use orthogonal reset ports $|a\rangle,|b\rangle$, the counted jumps $J_+=\sqrt{\Gamma}|a\rangle\langle b|$ and $J_-=\sqrt{\Gamma r}|b\rangle\langle a|$, and a static Hamiltonian $H$. There are no additional channels. Fix $\Gamma>0$, $0<r<1$, and the centered norm budget $\min_{c\in\mathbb R}\lVert H-cI\rVert\le B$ with $B>0$. A scalar shift leaves the dynamics unchanged, so we use $\lVert H\rVert\le B$ below. Write $d$ for the dimension of the smallest $H$-invariant subspace containing both ports. The long-time limit is taken for each fixed clock. For a positive net rate $j$, write $F=D/j$ for the Fano factor of the signed count, with $D$ the variance growth rate.
+Use orthogonal reset ports $|a\rangle,|b\rangle$, the counted jumps $J_+=\sqrt{\Gamma}|a\rangle\langle b|$ and $J_-=\sqrt{\Gamma r}|b\rangle\langle a|$, and a static Hamiltonian $H$. There are no additional channels. Fix $\Gamma>0$, $0\lt r<1$, and the centered norm budget $\min_{c\in\mathbb R}\lVert H-cI\rVert\le B$ with $B>0$. A scalar shift leaves the dynamics unchanged, so we use $\lVert H\rVert\le B$ below. Write $d$ for the dimension of the smallest $H$-invariant subspace containing both ports. The long-time limit is taken for each fixed clock. For a positive net rate $j$, write $F=D/j$ for the Fano factor of the signed count, with $D$ the variance growth rate.
 
 Define
 ```math
@@ -14,7 +14,7 @@ J_d=\frac{1-r}{2/\Gamma+(1+r)\kappa+(d-2)r(1/\Gamma+\kappa)}.
 
 Every clock in this class has $j\le J_d$. A resonant two-level Hamiltonian of norm $B$ attains the global maximum $J_2$.
 
-At a prescribed rate $J_3<j\le J_2$, the minimum Fano factor over all finite clockworks is
+At a prescribed rate $J_3\lt j\le J_2$, the minimum Fano factor over all finite clockworks is
 ```math
 F_{\min}(j)=\frac{1+r}{1-r}
 -\frac{3(1-r)}{1+r}\,u(1-u),
@@ -23,7 +23,7 @@ u=\frac{2j}{\Gamma(1-r)}.
 ```
 Its reciprocal is the largest signed-count precision at that rate. A resonant two-level Hamiltonian attains it with an off-diagonal coupling chosen to give $j$.
 
-For positive finite $r$, the interval is nonempty since $J_3<J_2$. Below that interval the dimension bound still holds. Determining the optimal precision there is open. The orthogonal-port restriction matters: coincident ports can give a difference of two Poisson counters without any Hamiltonian. The result applies to the effective reset model. The [thermal interface](thermodynamic_interface.md) gives the additional conditions for interpreting $-\log r$ as reservoir entropy per net tick.
+For positive finite $r$, the interval is nonempty since $J_3\lt J_2$. Below that interval the dimension bound still holds. Determining the optimal precision there is open. The orthogonal-port restriction matters: coincident ports can give a difference of two Poisson counters without any Hamiltonian. The result applies to the effective reset model. The [thermal interface](thermodynamic_interface.md) gives the additional conditions for interpreting $-\log r$ as reservoir entropy per net tick.
 
 ## 2. Purity balance bounds the coherent current
 
@@ -64,7 +64,7 @@ Inserting the two population bounds proves $j\le J_d$. This occupation cost foll
 
 ## 4. Exact comparison at the same rate
 
-Fix $J_3<j\le J_2$. Because $J_d\le J_3$ for $d\ge3$, only $d=2$ can realize this rate. After removing a scalar and changing the phases of the ports, any two-level Hamiltonian has the form
+Fix $J_3\lt j\le J_2$. Because $J_d\le J_3$ for $d\ge3$, only $d=2$ can realize this rate. After removing a scalar and changing the phases of the ports, any two-level Hamiltonian has the form
 ```math
 H=\begin{pmatrix}\delta/2&g\\ g&-\delta/2\end{pmatrix},
 \qquad g>0,\qquad g^2+\delta^2/4\le B^2.
@@ -103,7 +103,7 @@ As the resonant coupling increases from zero to $B$, its rate increases continuo
 
 For comparison, the [bounded-hazard accuracy–resolution argument](../references/README.md#mes23) can also bound the signed process at every positive rate. In a positive-tick block write $T$ for its duration, $M$ for its number of reverse ticks and $q=\mathbb E(1-M)$. Insert a deterministic pause of length $1/j$ immediately after each reverse tick. In the paused process the block duration is $X=T+M/j$, and $\mathbb EX=1/j$. The conditional intensity of a positive tick is at most $\Gamma$ in active time and zero during a pause. Averaging over the past conditional on survival preserves this upper bound for the hazard of $X$.
 
-Let $E$ be exponential with unit rate, and write $X$ as the generalized inverse of its integrated hazard applied to $E$. The bound on the hazard implies that the inverse increases by at least $(v-u)/\Gamma$ between input values $u<v$. For independent copies this yields $\mathrm{Var}(X)\ge1/\Gamma^2$. Because $1-M-jT=1-jX$, the [renewal variance formula](precision_bound.md#4-renewal-blocks-and-their-signed-rewards) gives $F=j^2\mathrm{Var}(X)/q$. Integrated reciprocity gives $q\le1-r$. Hence
+Let $E$ be exponential with unit rate, and write $X$ as the generalized inverse of its integrated hazard applied to $E$. The bound on the hazard implies that the inverse increases by at least $(v-u)/\Gamma$ between input values $u\lt v$. For independent copies this yields $\mathrm{Var}(X)\ge1/\Gamma^2$. Because $1-M-jT=1-jX$, the [renewal variance formula](precision_bound.md#4-renewal-blocks-and-their-signed-rewards) gives $F=j^2\mathrm{Var}(X)/q$. Integrated reciprocity gives $q\le1-r$. Hence
 ```math
 \mathcal P\le(1-r)\left(\frac{\Gamma}{j}\right)^2.
 ```

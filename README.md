@@ -47,7 +47,7 @@ For orthogonal ports and fixed forward jump rate $\Gamma$, impose a centered Ham
 J_2=\frac{\Gamma(1-r)}{2+\Gamma^2(1+r)^2/(4B^2)}.
 ```
 
-A stricter ceiling $J_3$ holds whenever three or more levels participate in the dynamics. Throughout $J_3<j\le J_2$, a resonant qubit attains the exact best signed-count precision:
+A stricter ceiling $J_3$ holds whenever three or more levels participate in the dynamics. Throughout $J_3\lt j\le J_2$, a resonant qubit attains the exact best signed-count precision:
 
 ```math
 F_{\min}(j)=\frac{1+r}{1-r}-\frac{3(1-r)}{1+r}\,u(1-u),
