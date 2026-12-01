@@ -379,11 +379,11 @@ Dependencies name earlier milestones whose ideas are used directly. The source p
 **Sources:** [WM §3.6 and §4.2](anchor.md); [model §§3–4](../science/model.md); [thermodynamic interface §§4–6](../science/thermodynamic_interface.md).
 
 <a id="m29"></a>
-### M29. Distinguish attribution, proof, and finite verification
+### M29. Establish the logarithmic affinity-cost law
 
-**Central question:** Which ingredients are inherited, which claims are proved here, and what do the numerical checks establish?
+**Central question:** How much affinity is necessary and sufficient to attain large precision when the rate can vary?
 
-**Understanding target:** Identify the prior exponential advantage and exceptional-point escape law, the present converse and finite-bias control, and the role of independent tilted-generator and block-moment calculations. Distinguish an all-dimension argument from a finite recurrence or parameter sweep.
+**Understanding target:** Combine the converse with the finite-affinity construction at $d=\lceil P\rceil$ to obtain the logarithmic order law. Identify the inherited escape mechanism, the slower tick rate, and the open sharp coefficient. Compare independent tilted-generator and block-moment evidence with what the proof establishes.
 
 **Dependencies and story role:** [M18](#m18), [M24](#m24), [M26](#m26), [M28](#m28). This assembles the evidence and attribution needed to interpret the contribution accurately.
 
@@ -392,14 +392,14 @@ Dependencies name earlier milestones whose ideas are used directly. The source p
 **Sources:** [WM §4.7](anchor.md); [related work](../references/related_work.md); [verification account](../verification/README.md); [core proofs](../science/precision_bound.md).
 
 <a id="m30"></a>
-### M30. Synthesize the logarithmic affinity-cost law
+### M30. Locate the exact high-rate precision frontier
 
-**Central question:** What is the project's complete conclusion about precision, affinity, and clock architecture?
+**Central question:** Can extra active levels improve signed-count precision at a fixed high net rate and fixed coherent strength?
 
-**Understanding target:** Combine the converse with $d=\lceil P\rceil$ in the construction to explain $\tfrac12\log P\le\Sigma_{\min}(P)\le3\log\lceil P\rceil+16\log2$ for $P\ge2$. State the common optimization class, the slower constructive tick rate, the conditional entropy interpretation, and the open sharp coefficient.
+**Understanding target:** Trace the stationary purity balance and count the occupation required by each additional active level. Explain why the three-level rate ceiling restricts the high-rate regime to a qubit. Compare tilted counting statistics at the same net rate and show why resonance optimizes the precision there.
 
 **Dependencies and story role:** [M12](#m12), [M18](#m18), [M24](#m24), [M25](#m25), [M26](#m26), [M27](#m27), [M28](#m28), [M29](#m29). This integrates the two proof branches and their scope into the project's global meaning.
 
-**Conceptual connection:** Coherent timing can attain exponential-order precision growth, while a complete paired reset still imposes a finite ceiling at every finite affinity.
+**Conceptual connection:** A finite reverse rate and a fixed Hamiltonian budget turn stationarity into a dimension constraint. The fastest clocks have no room to increase precision by adding active levels.
 
-**Sources:** [WM §3.6 and §4.2](anchor.md); [model §3](../science/model.md#3-what-the-order-law-optimizes); [construction §7](../science/achievability.md#7-the-logarithmic-affinity-cost-law); [established scope and open questions](../references/related_work.md).
+**Sources:** [WM §3.6, §4.2 and §4.7](anchor.md) · [rate–precision frontier](../science/rate_precision_frontier.md) · [fixed-rate verification](../verification/README.md#rate-and-precision-frontier).

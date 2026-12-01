@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "seed": 381,
+  "dimensions": {
+    "cases": 800,
+    "maximum_rate_to_bound": {
+      "2": 0.9995955463125663,
+      "3": 0.9478016604137538,
+      "4": 0.8965367534711413,
+      "5": 0.6036581434840649,
+      "8": 0.6309802779945475
+    },
+    "minimum_spectral_floor_slack": 3.409452248026579e-07
+  },
+  "qubits": {
+    "resonant_cases": 64,
+    "detuned_comparisons": 48,
+    "maximum_frontier_fano_error": 1.815436689867056e-12,
+    "maximum_independent_block_fano_error": 2.2950530365051236e-12,
+    "minimum_detuning_fano_penalty": 1.5070548826656704e-06
+  },
+  "coupled_level": [
+    {
+      "coupling": 0.3,
+      "current": 0.10550724637681168,
+      "occupation": 0.5886956521739127
+    },
+    {
+      "coupling": 0.03,
+      "current": 0.11583768115942025,
+      "occupation": 0.6300173913043484
+    },
+    {
+      "coupling": 0.003,
+      "current": 0.11594098550724641,
+      "occupation": 0.630430608695652
+    }
+  ]
+}

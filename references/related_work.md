@@ -108,9 +108,17 @@ The [precision proof](../science/precision_bound.md) combines them with an accre
 
 The related transport analysis [QTP](README.md#qtp) concerns noninteracting fermionic serial-chain conduction between occupied and empty reservoirs. Its transport fluctuations and contact-throughput accounting are relevant context. Its many-particle injection and extraction process does not identify directly with the full-reset one-excitation process studied here. Similar dimension scalings in these settings are not, by themselves, a theorem transfer.
 
-## 7. What is established and what remains open
+## 7. Counting at fixed Hamiltonian strength
 
-The proved combination is a uniform finite-affinity ceiling and a constructive exponential-order lower bound within the stated reset class. In the normalization of the construction, the larger precision comes with net rate $\Theta(\Gamma d^{-2})$. The result establishes neither the best exponential coefficient nor a fixed-rate optimum.
+[MLBF21](README.md#mlbf21), Section 2.1, gives the detuned two-level generator and its first two counting cumulants in Eqs. (6)–(10). In their notation, take $\Gamma=\gamma(n+1)$, $r=n/(n+1)$ and $2g=\Omega$. Because each net emission carries the same energy, dividing their uncertainty product by the affinity gives the Fano factor in our convention. [KL25](README.md#kl25), Appendix D, Eqs. (D1)–(D4), gives the resonant finite-temperature specialization. These sources establish the two-level statistics. The [rate theorem](../science/rate_precision_frontier.md) places the comparison at the same signed rate and proves the dimension obstruction needed to make the two-level result optimal over all finite clockworks on a specified interval.
+
+[MES23](README.md#mes23) bounds unsigned waiting-time accuracy using a limited tick hazard. The signed-current extension here changes each positive-tick block by a deterministic pause for every negative tick, producing a waiting-time variance that exactly equals the centered signed-reward variance after rescaling. The resulting all-rate bound inherits the bounded-hazard argument. The exact high-rate frontier additionally needs the Hamiltonian norm budget, stationarity of purity, and a lower bound on the weight of each active level.
+
+The related [thermal-reset clock](https://github.com/GoGoKo699/Quantum-Clock-Thermal-Reset/tree/46b39e2bc0eb0afc88e2593d5b1cba514bb289a4) includes a multistep thermal interface and establishes a useful precision regime at rates decreasing with dimension. The [restart clock](https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/tree/4e275bdc621e7fa250a19c2e29f122499095bdfc) studies unobserved Poisson restart faults and unsigned waiting times. The [calibration account](https://github.com/GoGoKo699/Quantum-Clock-Calibration-Cost/tree/097c559f31bd7bef2ae1fb175462242cd9649f5d) charges the reference needed to turn current into a usable time estimate. Each comparison changes the dynamical model or the objective.
+
+## 8. What is established and what remains open
+
+The affinity-order result combines a uniform finite-affinity ceiling and a constructive exponential-order lower bound. In the normalization of the construction, the larger precision comes with net rate $\Theta(\Gamma d^{-2})$. The fixed-strength result gives a sharp optimum for orthogonal ports above the three-level rate ceiling. The sharp affinity exponent and the optimal precision at lower rates remain open.
 
 The following questions require additional results:
 
@@ -118,6 +126,6 @@ The following questions require additional results:
 - Generalization to multiple thermodynamic reset pairs or higher-rank outcomes.
 - Bounds for retained quantum memory and more general choices of time estimator.
 - Uniform microscopic control of finite-rate thermal interfaces as dimension grows.
-- The optimal tradeoff among entropy per tick, precision, speed, and allowed coupling scales.
+- The optimal tradeoff at rates at or below the three-level ceiling, where larger clockworks can participate.
 
 These questions preserve the distinction between the exact effective-generator result and the broader thermodynamics of autonomous timekeeping.

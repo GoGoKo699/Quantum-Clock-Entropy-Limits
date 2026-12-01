@@ -15,7 +15,7 @@ The tutorial follows the settled map's two phases. Wiseman and Milburn's *Quantu
 | [M13–M18](milestones.md#m13) | A physical constraint on tick signs becomes an affinity-only converse |
 | [M19–M24](milestones.md#m19) | An ideal timing law becomes a controlled finite-affinity clock |
 | [M25–M28](milestones.md#m25) | Noise, retained memory, entropy accounting, and device-level scope |
-| [M29–M30](milestones.md#m29) | Attribution and evidence support the logarithmic cost law |
+| [M29–M30](milestones.md#m29) | The affinity order law and the exact high-rate frontier |
 
 ## 1. A detector report prepares the next starting state
 
@@ -361,7 +361,7 @@ Finally, raising $\Gamma$ can compensate for the constructive rate slowdown, but
 
 ## 8. The global result and its evidence
 
-**M29–M30.** Two different arguments now address the same model and observable. The converse applies to every finite clock in the class. The construction provides one explicit family with controlled finite reverse rate.
+**M29.** Two different arguments address the same model and observable. The converse applies to every finite clock in the class. The construction provides one explicit family with controlled finite reverse rate.
 
 Let $\Sigma_{\min}(P)$ be the infimum affinity among these clocks with precision at least $P$. For $P\ge2$, the converse and the construction with $d=\lceil P\rceil$ give
 
@@ -379,4 +379,12 @@ The attribution is part of this conclusion. [Meier et al.](../references/README.
 
 The [verification account](../verification/README.md) compares finite calculations of the same counting statistics and checks finite instances of the construction. Those checks support the implementations. The all-dimension claims rely on the analytical arguments in the [precision proof](../science/precision_bound.md) and [achievability proof](../science/achievability.md).
 
-The resulting physical statement is specific: coherent dimension can support exponential-order growth of signed-count precision with affinity, while a complete paired reset still imposes a finite ceiling at every finite affinity. Its interpretation as a logarithmic entropy cost holds under the stated tightly coupled thermal realization.
+The logarithmic entropy interpretation holds under the stated tightly coupled thermal realization.
+
+## 9. How fast ticking changes the optimal clockwork
+
+**M30.** Fix the forward rate and the centered Hamiltonian norm, and take the reset ports to be orthogonal. In a steady state the Hamiltonian cannot change purity. Balancing the purity change of the two dissipators gives a relation between port occupations and the coherences needed to supply the net current. The norm budget limits how much current those coherences can carry.
+
+Finite reverse bias also bounds the stationary weight of every active level from below. Therefore a clockwork with three or more active levels has a strictly smaller rate ceiling than the fastest two-level clock. At a rate above that ceiling we can restrict the comparison to two levels. Weight the jump terms by opposite counting factors and differentiate the stationary eigenvalue to obtain the signed current and its variance. Matching the current fixes the zero-frequency coherence response. The derivative of that response then makes resonance optimal.
+
+The [frontier proof](../science/rate_precision_frontier.md) gives both ceilings and the optimal Fano factor. The [verification](../verification/README.md#rate-and-precision-frontier) checks the same-rate comparison and shows how an extra level retains stationary occupation even when its coupling is weak.
