@@ -12,6 +12,7 @@ Use Python 3.10 or later from the repository root:
 python -m pip install -r verification/requirements.txt
 python verification/run_checks.py --output verification/results.json
 python verification/check_frontier.py --output verification/frontier_results.json
+python verification/check_rate_penalty.py --output verification/rate_penalty_results.json
 ```
 
 The script uses dense linear algebra, NumPy and SciPy. It does not download data, sample trajectories or require a GPU. The random seed is fixed at `70905`; the output records the numerical-library versions. [results.json](results.json) contains the recorded run, including every tested parameter case and summary residuals.
@@ -34,6 +35,10 @@ The converse suite has 195 cases, and the construction suite has 12 cases. The r
 ## Rate and precision frontier
 
 The [frontier verifier](check_frontier.py) works with the full superoperator at forward rate one. It tests the dimension-resolved rate ceiling and stationary spectral floor in 800 random complex Hamiltonians across five dimensions, four biases and four norm budgets. For 64 resonant clocks it computes signed current and variance independently from the tilted generator and positive-tick block moments. The sweep reaches the exact rate ceiling at each bias and budget. It also tests 48 feasible detuned clocks at matched current and three strengths of a weak link to an extra active level. [Frontier results](frontier_results.json) records the residuals and the third-level stationary occupation.
+
+## Precision penalty near the three-level ceiling
+
+The [precision penalty verifier](check_rate_penalty.py) evaluates stationary occupation deficits and the waiting-time second-moment bound on a deterministic ensemble of complex qutrit Hamiltonians. It compares the direct tilted-generator Fano factor with independent positive-tick block moments, checks the explicit qubit interval, and evaluates the phase-tuned qutrit family at five decreasing couplings. Along that family it checks the no-tick Lyapunov formula and records the product of the Fano factor and the rate deficit. The [results](rate_penalty_results.json) are finite checks of the inputs and limiting behavior in the [proof](../science/rate_ceiling_precision_penalty.md).
 
 ## Numerical conventions
 

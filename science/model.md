@@ -83,7 +83,7 @@ Multiplying $H$ and both jump rates by a common positive timescale factor multip
 
 ### A fixed-rate question
 
-The [rate–precision frontier](rate_precision_frontier.md) fixes the forward rate $\Gamma$, the reverse ratio $r$, and a centered Hamiltonian norm budget $B$. It assumes orthogonal reset ports and uses the dimension of their active space. Its optimization compares clocks at a specified signed current $j$ and takes the long-time limit for each fixed clock. The exact optimum is identified above the three-level rate ceiling.
+The [rate–precision frontier](rate_precision_frontier.md) fixes the forward rate $\Gamma$, the reverse ratio $r$, and a centered Hamiltonian norm budget $B$. It assumes orthogonal reset ports and uses the dimension of their active space. Its optimization compares clocks at a specified signed current $j$ and takes the long-time limit for each fixed clock. The resonant qubit is optimal above and within an explicit interval below the three-level rate ceiling. The [precision penalty proof](rate_ceiling_precision_penalty.md) explains how the qutrit's fluctuation cost excludes it in the latter interval.
 
 ## 4. Affinity and entropy are separate premises
 

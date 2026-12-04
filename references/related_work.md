@@ -116,9 +116,15 @@ The related transport analysis [QTP](README.md#qtp) concerns noninteracting ferm
 
 The related [thermal-reset clock](https://github.com/GoGoKo699/Quantum-Clock-Thermal-Reset/tree/46b39e2bc0eb0afc88e2593d5b1cba514bb289a4) includes a multistep thermal interface and establishes a useful precision regime at rates decreasing with dimension. The [restart clock](https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/tree/4e275bdc621e7fa250a19c2e29f122499095bdfc) studies unobserved Poisson restart faults and unsigned waiting times. The [calibration account](https://github.com/GoGoKo699/Quantum-Clock-Calibration-Cost/tree/097c559f31bd7bef2ae1fb175462242cd9649f5d) charges the reference needed to turn current into a usable time estimate. Each comparison changes the dynamical model or the objective.
 
-## 8. What is established and what remains open
+## 8. Rate saturation and intermittency
 
-The affinity-order result combines a uniform finite-affinity ceiling and a constructive exponential-order lower bound. In the normalization of the construction, the larger precision comes with net rate $\Theta(\Gamma d^{-2})$. The fixed-strength result gives a sharp optimum for orthogonal ports above the three-level rate ceiling. The sharp affinity exponent and the optimal precision at lower rates remain open.
+[GL10](README.md#gl10) connects an intermittently occupied dark level to large photon-count fluctuations in a driven three-level atom. [MRLG21](README.md#mrlg21) develops effective classical metastable dynamics and trajectory statistics for open quantum systems. The present [precision penalty](../science/rate_ceiling_precision_penalty.md) starts from a constraint on the stationary signed current. Approaching the three-level ceiling bounds the link strength by the rate deficit while finite reverse bias fixes a positive occupation floor. A bound on the waiting-time second moment then gives an inverse-gap Fano factor and a larger interval of exact qubit optimality. A coherent qutrit with a phase chosen to cancel the forward injection into the slow mode at zero frequency attains the order of the bound.
+
+[MLBF21](README.md#mlbf21), §3.3, optimizes a thermodynamic uncertainty product over three-level models and finds its best qutrit for a jump operator that coherently sums two transitions. Their comparison also includes simple jump operators. The present optimization fixes the forward rate coefficient, reverse ratio, Hamiltonian norm and net current of a single complete-reset link. This makes a qutrit helpful or harmful according to its precision at the same signed current.
+
+## 9. What is established and what remains open
+
+The affinity-order result combines a uniform finite-affinity ceiling and a constructive exponential-order lower bound. In the normalization of the construction, the larger precision comes with net rate $\Theta(\Gamma d^{-2})$. The fixed-strength result gives a sharp optimum for orthogonal ports above and within a certified interval below the three-level rate ceiling. The sharp affinity exponent and the optimal precision at lower rates remain open.
 
 The following questions require additional results:
 
@@ -126,6 +132,6 @@ The following questions require additional results:
 - Generalization to multiple thermodynamic reset pairs or higher-rank outcomes.
 - Bounds for retained quantum memory and more general choices of time estimator.
 - Uniform microscopic control of finite-rate thermal interfaces as dimension grows.
-- The optimal tradeoff at rates at or below the three-level ceiling, where larger clockworks can participate.
+- The lower-rate precision frontier beyond the certified qubit interval, including the first rate at which a larger clockwork improves on the qubit.
 
 These questions preserve the distinction between the exact effective-generator result and the broader thermodynamics of autonomous timekeeping.

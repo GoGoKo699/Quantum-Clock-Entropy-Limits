@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "seed": 481,
+  "forward_rate": 1,
+  "reverse_ratio": 0.5,
+  "budget": 1.0,
+  "complex_qutrits": {
+    "cases": 108,
+    "maximum_deficit_error": 9.992007221626409e-16,
+    "maximum_coupling_bound_ratio": 0.00464871199200216,
+    "maximum_second_moment_bound_ratio": 0.09845331885303961,
+    "maximum_fano_disagreement": 9.51838523482899e-14
+  },
+  "extended_interval": {
+    "qubit_rate_ceiling": 0.1951219512195122,
+    "qutrit_rate_ceiling": 0.15384615384615385,
+    "four_level_rate_ceiling": 0.12698412698412698,
+    "certified_width": 1.1379205477652126e-08,
+    "tested_rate": 0.15384614815655112,
+    "tested_qubit_fano": 2.7633136042155164,
+    "certified_qutrit_fano_lower_bound": 13.121739149761446
+  },
+  "matching_family": [
+    {
+      "t": 0.1,
+      "no_tick_spectator_population": 0.005891429372983666,
+      "rate_gap_over_t_squared": 0.10204240835946786,
+      "current": 0.15282572976255918,
+      "rate_gap": 0.0010204240835946787,
+      "fano": 9.742259387032396,
+      "rate_gap_times_fano": 0.00994123610715419,
+      "spectator_population": 0.21293591036716492,
+      "deficit_error": 2.914335439641036e-16,
+      "coupling_bound_ratio": 0.0025303970742224916,
+      "second_moment_bound_ratio": 0.00967951509559024,
+      "relative_fano_disagreement": 0.0
+    },
+    {
+      "t": 0.05,
+      "no_tick_spectator_population": 0.001479322102265539,
+      "rate_gap_over_t_squared": 0.10317051411701249,
+      "current": 0.15358822756086132,
+      "rate_gap": 0.00025792628529253125,
+      "fano": 29.267167400718943,
+      "rate_gap_times_fano": 0.007548771768702105,
+      "spectator_population": 0.21189068058898466,
+      "deficit_error": 3.0531133177191805e-16,
+      "coupling_bound_ratio": 0.0025457742068714893,
+      "second_moment_bound_ratio": 0.01033424176641776,
+      "relative_fano_disagreement": 7.28334306526684e-16
+    },
+    {
+      "t": 0.02,
+      "no_tick_spectator_population": 0.00023698173296025663,
+      "rate_gap_over_t_squared": 0.10348940371787685,
+      "current": 0.1538047580846667,
+      "rate_gap": 4.139576148715074e-05,
+      "fano": 165.95307167402765,
+      "rate_gap_times_fano": 0.00686975377307808,
+      "spectator_population": 0.21159494575215482,
+      "deficit_error": 3.885780586188048e-16,
+      "coupling_bound_ratio": 0.002550176923594008,
+      "second_moment_bound_ratio": 0.010537184788497814,
+      "relative_fano_disagreement": 0.0
+    },
+    {
+      "t": 0.005,
+      "no_tick_spectator_population": 1.4814598766444452e-05,
+      "rate_gap_over_t_squared": 0.10354648867894056,
+      "current": 0.15384356518393688,
+      "rate_gap": 2.588662216973514e-06,
+      "fano": 2606.7813869826714,
+      "rate_gap_times_fano": 0.006748076484391854,
+      "spectator_population": 0.2115419932468242,
+      "deficit_error": 3.3306690738754696e-16,
+      "coupling_bound_ratio": 0.002550967644545682,
+      "second_moment_bound_ratio": 0.01057442900372921,
+      "relative_fano_disagreement": 1.7444782794495497e-16
+    },
+    {
+      "t": 0.0002,
+      "no_tick_spectator_population": 2.3703703255645253e-08,
+      "rate_gap_over_t_squared": 0.10355028987052428,
+      "current": 0.15384614970414226,
+      "rate_gap": 4.142011594820971e-09,
+      "fano": 1627222.1659965701,
+      "rate_gap_times_fano": 0.006739973078907489,
+      "spectator_population": 0.2115384671893488,
+      "deficit_error": 3.191891195797325e-16,
+      "coupling_bound_ratio": 0.002551020321170211,
+      "second_moment_bound_ratio": 0.010576919085290208,
+      "relative_fano_disagreement": 1.1446778369628497e-15
+    }
+  ]
+}

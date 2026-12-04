@@ -55,7 +55,7 @@ F_{\min}(j)=\frac{1+r}{1-r}-\frac{3(1-r)}{1+r}\,u(1-u),
 \qquad \mathcal P_{\max}(j)=\frac{1}{F_{\min}(j)}.
 ```
 
-Finite reverse bias forces every active level to carry stationary weight. This yields the dimension exclusion and explains why adding coherent levels cannot improve fast ticking in this range.
+Finite reverse bias forces every active level to carry stationary weight. A qutrit approaching $J_3$ must weakly couple its occupied third level, which increases the signed-count Fano factor at least as $1/(J_3-j)$. An explicit qutrit attains this order. The [precision penalty theorem](science/rate_ceiling_precision_penalty.md) uses this divergence to extend the exact resonant-qubit frontier to a certified interval below $J_3$.
 
 ## Signed ticks with hidden restarts
 
@@ -77,6 +77,7 @@ The exponential quantum precision advantage was demonstrated by [Meier et al.](r
 | Why does finite affinity impose a ceiling? | [Precision bound](science/precision_bound.md) |
 | Can logarithmic affinity cost be attained? | [Finite-bias construction](science/achievability.md) |
 | How fast can the clock tick at fixed coupling strength? | [Rate bound and exact high-rate precision](science/rate_precision_frontier.md) |
+| What happens to precision near the three-level rate ceiling? | [Precision penalty and extended exact interval](science/rate_ceiling_precision_penalty.md) |
 | Which noise and boundary cases are covered? | [Extensions and boundaries](science/extensions.md) |
 | When is affinity physical entropy? | [Thermodynamic interface](science/thermodynamic_interface.md) |
 | What is inherited, and what is added? | [Related work](references/related_work.md) and [sources](references/README.md) |
@@ -99,9 +100,10 @@ From the repository root, with Python 3.10 or later:
 python -m pip install -r verification/requirements.txt
 python verification/run_checks.py --output verification/results.json
 python verification/check_frontier.py --output verification/frontier_results.json
+python verification/check_rate_penalty.py --output verification/rate_penalty_results.json
 ```
 
-The suite compares tilted-generator cumulants with independent renewal-block moments, tests the absorption constraint for real and complex Hamiltonians and unital noise, and checks the exceptional-point recurrence in exact rational arithmetic. The frontier checks also compare fixed-rate resonant and detuned clocks and test the stationary population constraint in larger clockworks. The scientific pages prove the general statements.
+The suite compares tilted-generator cumulants with independent renewal-block moments, tests the absorption constraint for real and complex Hamiltonians and unital noise, and checks the exceptional-point recurrence in exact rational arithmetic. The frontier checks compare fixed-rate resonant and detuned clocks and verify the growing fluctuation penalty for a qutrit family approaching its rate ceiling. The scientific pages prove the general statements.
 
 ## Purpose and contact
 

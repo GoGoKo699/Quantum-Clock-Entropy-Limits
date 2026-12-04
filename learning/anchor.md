@@ -175,6 +175,7 @@ The project supplies the chain of arguments from its model to the research resul
 | Nonnegative-duration relaxation giving the precision ceiling | [Precision proof, §5](../science/precision_bound.md#5-optimizing-over-all-nonnegative-block-durations) |
 | Explicit chain, wavepacket norm bound, and finite-reverse-rate estimates | [Achievability](../science/achievability.md) |
 | Stationary purity and population constraints, followed by tilted two-level counting at fixed rate | [Rate–precision frontier](../science/rate_precision_frontier.md) |
+| Evolution conditioned on no positive tick, with reverse recycling and a bound on the occupation time of a weakly coupled level | [Precision penalty near the three-level ceiling](../science/rate_ceiling_precision_penalty.md) |
 | Unobserved restart, signed counting fields, and the matched-rate qubit comparison | [Signed restart frontier](../science/signed_restart_frontier.md) |
 | Entropy boundary identity and microscopic implementation limits | [Thermodynamic interface](../science/thermodynamic_interface.md) |
 

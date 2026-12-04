@@ -57,11 +57,31 @@
     },
     {
       "path": "science/rate_precision_frontier.md",
-      "index": 49,
+      "index": 51,
       "source_sha256": "581881da63e252bf70558b4be571f5206ed17ae076d629fcc6ff8d4800767f9f",
       "required_text": [
         "rpaI",
         "\u2265rpaI"
+      ]
+    },
+    {
+      "path": "science/rate_ceiling_precision_penalty.md",
+      "index": 75,
+      "source_sha256": "23883473ca9f95e50c735c0ea90f55b63e46227c71a040df6ee0ce3e770dd218",
+      "required_text": [
+        "F\u2265",
+        "4h2",
+        "pc\u2265"
+      ]
+    },
+    {
+      "path": "science/rate_ceiling_precision_penalty.md",
+      "index": 87,
+      "source_sha256": "10b8c51e3a944f34d7179127d8c7ea4401013ce36d0177e214d1d2521d8afbdb",
+      "required_text": [
+        "J3",
+        "A0",
+        "min"
       ]
     }
   ]

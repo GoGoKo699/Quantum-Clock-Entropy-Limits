@@ -93,3 +93,15 @@ The bounded-hazard theorem controls unsigned waiting-time accuracy. Its hazard a
 Paul Menczel, Eetu Loisa, Kay Brandner and Christian Flindt, **Thermodynamic uncertainty relations for coherently driven open quantum systems**, *Journal of Physics A* **54**, 314002 (2021). [DOI](https://doi.org/10.1088/1751-8121/ac0c8f) · [Primary PDF](https://arxiv.org/pdf/2104.12712).
 
 Section 2.1, Eqs. (6)–(10), gives the same detuned qubit cumulants in rotating-frame variables and minimizes the thermodynamic uncertainty product over the qubit parameters. The all-dimension high-rate exclusion and budget-constrained frontier are separate results.
+
+## GL10
+
+Juan P. Garrahan and Igor Lesanovsky, “Thermodynamics of Quantum Jump Trajectories,” *Physical Review Letters* **104**, 160601 (2010). [Article](https://doi.org/10.1103/PhysRevLett.104.160601).
+
+The blinking three-level example relates bright and dark residence times to enhanced photon-count fluctuations near weak coupling. It supplies the physical context for the fluctuation mechanism studied here under a signed-current rate constraint.
+
+## MRLG21
+
+Katarzyna Macieszczak, Dominic C. Rose, Igor Lesanovsky, and Juan P. Garrahan, “Theory of classical metastability in open quantum systems,” *Physical Review Research* **3**, 033047 (2021). [Article](https://doi.org/10.1103/PhysRevResearch.3.033047) · [arXiv](https://arxiv.org/abs/2006.01227).
+
+This work derives effective classical dynamics and counting statistics from low-lying modes of metastable open quantum systems. The clock proof derives a residence-time bound from the rate deficit directly, with a two-port norm constraint and signed renewal blocks.
