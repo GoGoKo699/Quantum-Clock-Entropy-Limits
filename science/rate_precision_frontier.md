@@ -23,7 +23,7 @@ u=\frac{2j}{\Gamma(1-r)}.
 ```
 Its reciprocal is the largest signed-count precision at that rate. A resonant two-level Hamiltonian attains it with an off-diagonal coupling chosen to give $j$.
 
-For positive finite $r$, the interval is nonempty since $J_3\lt J_2$. Below that interval the dimension bound still holds. Determining the optimal precision there is open. The orthogonal-port restriction matters: coincident ports can give a difference of two Poisson counters without any Hamiltonian. The result applies to the effective reset model. The [thermal interface](thermodynamic_interface.md) gives the additional conditions for interpreting $-\log r$ as reservoir entropy per net tick.
+For positive finite $r$, the interval is nonempty since $J_3\lt J_2$. The [precision penalty theorem](rate_ceiling_precision_penalty.md) extends this exact same-rate optimum below $J_3$. It shows that a qutrit approaching $J_3$ has diverging signed-count variance per net tick, even though an explicit family can approach the rate ceiling. The orthogonal-port restriction matters because coincident ports can give a difference of two Poisson counters without any Hamiltonian. The result applies to the effective reset model. The [thermal interface](thermodynamic_interface.md) gives the additional conditions for interpreting $-\log r$ as reservoir entropy per net tick.
 
 A [separate extension](signed_restart_frontier.md) treats added nonunital Poisson restarts. An active qutrit can then exceed the clean three-level rate ceiling and beat the restarted qubit at the same signed rate.
 

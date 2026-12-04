@@ -11,6 +11,7 @@
 
 - [Precision bound](science/precision_bound.md): no-count stability, integrated endpoint reciprocity, accretive-resolvent compression and the renewal-reward variance bound.
 - [High-rate frontier](science/rate_precision_frontier.md): centered Hamiltonian budget, active-dimension rate obstruction, exact resonant optimum over all finite clockworks in the highest-rate interval, and an all-rate signed hazard bound.
+- [Precision penalty](science/rate_ceiling_precision_penalty.md): inverse-gap qutrit Fano growth, matching family, and an exact qubit interval extending below the three-level rate ceiling.
 - [Signed restart frontier](science/signed_restart_frontier.md): hidden restart with paired signed resets, the optimal matched-rate qubit, and a phase-dependent qutrit witness.
 - [Finite-bias construction](science/achievability.md): an explicit bounded-strength chain, the ideal Erlang escape law, killed-evolution stability and uniform finite-reverse-rate control.
 - [Extensions and boundaries](science/extensions.md): stable unital inter-tick dynamics, coincident or disconnected endpoints, dark components, retained memory and alternative estimators.
@@ -29,6 +30,7 @@
 - [Structured sources](references/sources.json): machine-readable bibliographic records.
 - [Verification guide](verification/README.md): commands, numerical conventions, covered cases and limits.
 - [Frontier verifier](verification/check_frontier.py) and [results](verification/frontier_results.json): full-generator stationary and fluctuation checks, matched-rate detuning, and weak coupling to an active level.
+- [Precision penalty verifier](verification/check_rate_penalty.py) and [results](verification/rate_penalty_results.json): stationary deficits, killed evolution, and independent signed cumulants near the three-level rate ceiling.
 - [Calculation code](verification/run_checks.py) and [recorded results](verification/results.json): tilted-generator and independent block-moment checks, absorption constraints and exact rational characteristic identities.
 
 ## Essential distinctions
